@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
 {{- $title := cond .IsHome site.Title (printf "%s - %s" site.Title .Title) }}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ if .IsHome }}{{ site.Params.description }}{{ else }}{{ .Content | plainify | htmlUnescape | replaceRE `\s+` " " | truncate 150 }}{{ end }}{{ end }}">
