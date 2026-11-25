@@ -38,4 +38,4 @@ aliases: ["/blog/blog-rca/前言/blog-rca-00-001/"]
 [^2]: 張忠謀，《張忠謀回憶錄 下冊：一九六四——二〇一八》（臺北：遠見天下文化，2024），頁335-337。
 [^3]: 瞿宛文，〈護國神山的由來：再談台積電與台灣經濟發展模式〉，《思想》，46期（2023年2月），頁33-53。
 [^4]: [台積電裁員非自願離職員工的心聲園地](https://tsmc-labor.blogspot.com)
-[^5]: [新新聞雜誌「護國神山榮光的代價」專題報導](https://new7.storm.mg/semiconductor/index.html)
+[^5]: [新新聞雜誌「護國群山榮光的代價」專題報導](https://new7.storm.mg/semiconductor/index.html)

@@ -41,12 +41,12 @@ title: "Art Reviews"
 
 - 2026-01-07 〈《祭典．馬克白》的譯在言外〉，[牯嶺街小劇場文化報](https://drive.google.com/file/d/1gPIkAddaOxIKz98BAqJzYcmCGNeMBv2H/view)
   - also in [English version](/files/2026-review-macbeth-translations-en.pdf): The Unspoken Translations of *Macbeth Does a Ritual*
-- 2024-06-06 〈新時代的分而治之？《這不是個大使館》〉，[典藏ARTouch](https://artouch.com/art-views/content-143953.html)
+- 2024-06-06 〈新時代的分而治之？以《這不是個大使館》為例〉，[典藏ARTouch](https://artouch.com/art-views/content-143953.html)
 - 2022-08-05 〈理想主義與內部矛盾——《在流淌的邊角裡瞧你的聲音：七零青春紀事》〉，臺新ARTalks：藝論紛紛
 - 2022-03-08 〈暴力的歷史，無縫的劇場——《明白歌：走唱白色記憶未竟的故人事與未來歌》〉，[典藏ARTouch](https://artouch.com/art-views/art-exhibition/content-60078.html)
 - 2021-12-23 〈美學再現，或是再現剝削？——《被遺忘的》〉，[PAR表演藝術雜誌：直擊藝現場](https://par.npac-ntch.org/tw/article/doc/G5EB5WCIW4)
 - 2021-09-30 〈希望孕育自未知——《戲中壁Ｘ》〉，[表演藝術評論台](https://pareviews.ncafroc.org.tw/?p=68373)
+- 2021-06-01 〈走不出的魏海敏迷宮——《千年舞臺，我卻沒怎麼活過》〉，[PAR表演藝術雜誌：直擊藝現場](https://par.npac-ntch.org/tw/article/doc-%E8%B5%B0%E4%B8%8D%E5%87%BA%E7%9A%84%E9%AD%8F%E6%B5%B7%E6%95%8F%E8%BF%B7%E5%AE%AE-%E8%A9%95%E3%80%8A%E5%8D%83%E5%B9%B4%E8%88%9E%E8%87%BA%EF%BC%8C%E6%88%91%E5%8D%BB%E6%B2%92%E6%80%8E%E9%BA%BC%E6%B4%BB%E9%81%8E%E3%80%8B-fz3z0h5ng1)
 - 2021-05-07 〈政治語言的湮滅與重鑄——莎士比亞單人表演系列《母親．李爾王》、《王子．哈姆雷特》〉，[表演藝術評論台](https://pareviews.ncafroc.org.tw/?p=66823)
-- 2021-03-16 〈走不出的魏海敏迷宮——《千年舞臺，我卻沒怎麼活過》〉，[PAR表演藝術雜誌：直擊藝現場](https://par.npac-ntch.org/tw/article/doc-%E8%B5%B0%E4%B8%8D%E5%87%BA%E7%9A%84%E9%AD%8F%E6%B5%B7%E6%95%8F%E8%BF%B7%E5%AE%AE-%E8%A9%95%E3%80%8A%E5%8D%83%E5%B9%B4%E8%88%9E%E8%87%BA%EF%BC%8C%E6%88%91%E5%8D%BB%E6%B2%92%E6%80%8E%E9%BA%BC%E6%B4%BB%E9%81%8E%E3%80%8B-fz3z0h5ng1)
-- 2021-03-16 〈療癒的祝願——《梨花心地》〉，[苦勞網](https://www.coolloud.org.tw/node/95404)
+- 2021-03-16 〈《梨花心地》：921，女性和療癒的祝願〉，[苦勞網](https://www.coolloud.org.tw/node/95404)
 - 2020-10-15 〈記憶、提問與系譜——《范天寒和他的弟兄們》（2020版）〉，[表演藝術評論台](https://pareviews.ncafroc.org.tw/comments/8b3072b0-dd60-4ec6-842a-f3eba5e8342e)
