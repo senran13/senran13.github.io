@@ -77,6 +77,9 @@ h1 { font-size: var(--fs-h1); font-weight: 400; margin-bottom: 24px; }
 h2 { font-size: var(--fs-h2); font-weight: 700; }
 h3 { font-size: var(--fs-h3); font-weight: 700; }
 h4 { font-size: var(--fs-body); font-weight: 700; }
+/* 標題換行均勻、內文避免末行落單 */
+h1, h2, h3, h4 { text-wrap: balance; }
+p, li, blockquote { text-wrap: pretty; }
 * + h2 { margin-top: var(--h2-before); }
 * + h3 { margin-top: 1.2em; }
 hr, hr.divider { border: 0; border-top: 1px solid var(--rule); margin: 2em 0; }
@@ -220,6 +223,9 @@ ul.dated li { padding-left: var(--date-w); text-indent: calc(-1 * var(--date-w))
   :root { --gutter: 16px; }
   .side { position: sticky; bottom: auto; width: auto; height: auto; padding: 16px; border-bottom: 1px solid var(--ink-12); display: flex; flex-wrap: wrap; align-items: center; }
   .site-title { margin: 0 0 0 12px; font-size: 20px; }
+  /* 核取方塊在窄螢幕改為「看不見但能用鍵盤聚焦」，不再 display:none；固定在左上避免聚焦時頁面跳動 */
+  .menu-toggle { display: block; position: fixed; top: 0; left: 0; width: 1px; height: 1px; margin: 0; opacity: 0; }
+  .menu-toggle:focus-visible + .side .menu-button { outline: 2px solid var(--link); outline-offset: 4px; }
   .menu-button { display: block; width: 28px; height: 20px; cursor: pointer; position: relative; }
   .menu-button span, .menu-button::before, .menu-button::after { content: ""; position: absolute; left: 0; right: 0; height: 2px; background: var(--muted); }
   .menu-button span { top: 9px; } .menu-button::before { top: 1px; } .menu-button::after { bottom: 1px; }
