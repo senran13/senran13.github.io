@@ -39,6 +39,7 @@ title: "Art Reviews"
 
 ## 劇場評論 Performance Art Reviews
 
+- 2026-12-17 〈新的亞洲，還是舊的？——亞洲相遇《喑 Silent Voice》〉，[牯嶺街小劇場文化報](https://drive.google.com/file/d/1ixkEhQQSvWqRB6CeK4nLMreorHDz0pIJ/view)
 - 2026-01-07 〈《祭典．馬克白》的譯在言外〉，[牯嶺街小劇場文化報](https://drive.google.com/file/d/1gPIkAddaOxIKz98BAqJzYcmCGNeMBv2H/view)
   - also in [English version](/files/2026-review-macbeth-translations-en.pdf): The Unspoken Translations of *Macbeth Does a Ritual*
 - 2024-06-06 〈新時代的分而治之？以《這不是個大使館》為例〉，[典藏ARTouch](https://artouch.com/art-views/content-143953.html)
