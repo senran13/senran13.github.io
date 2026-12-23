@@ -17,6 +17,9 @@
 
   /* 行距與段距 */
   --lh: 1.5;          /* 行高：1.5 倍 */
+  --fs-article: 17px; /* 文章內文（只用於系列文章） */
+  --lh-article: 1.8;  /* 文章行高：中文字塊密，1.8 倍才鬆得開 */
+  --measure: 34em;    /* 文章每行上限約 34 字 */
   --after: .45em;     /* 段後：0.3 行（0.3 × 1.5em） */
   --h2-before: 1.6em; /* 大節標題段前 */
   --h-after: .5em;    /* 標題段後 */
@@ -175,7 +178,11 @@ details > summary { list-style: none; }
 .prose > .social img { width: 36px; height: 36px; }
 
 /* ---------- 文章（Beneath the Miracle 各篇） ---------- */
-.article { font-family: var(--font-serif); }
+.article { font-family: var(--font-serif); font-size: var(--fs-article); line-height: var(--lh-article); max-width: var(--measure); margin-inline: auto;
+  /* 瀏覽器內建中文排版（不支援者照舊顯示）：標點擠壓、中西文自動間距、嚴格避頭尾、行末標點懸掛（僅 Safari） */
+  text-spacing-trim: normal; text-autospace: normal; line-break: strict; hanging-punctuation: allow-end; }
+.article p { margin-bottom: .6em; }
+.article-index { max-width: none; margin-inline: 0; font-size: var(--fs-body); line-height: var(--lh); }
 .article-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; margin-bottom: 24px; }
 .article-head h1 { margin: 0; }
 .article-head .button { flex: 0 0 131px; }
